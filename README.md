@@ -1,284 +1,205 @@
-# 👋 Hi, I'm Muhammad Faizan Asim
+<h1 align="center">
+  Hi 👋 I'm Muhammad Faizan Asim
+</h1>
+
+<h3 align="center">
+  🚀 Software Engineer building Full-Stack Applications, AI Systems & Cloud Infrastructure
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00AEEF&center=true&vCenter=true&width=700&lines=Software+Engineer+building+AI-powered+systems;Full-Stack+Developer+%7C+Cloud+%7C+Machine+Learning;Founder+%7C+Researcher+%7C+Community+Builder" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;AI+%26+Generative+AI+Engineer;Cloud+%26+Backend+Systems+Builder;Open+Source+%26+Developer+Community+Leader" />
 </p>
 
 <p align="center">
-  <b>Software Engineer | Full-Stack • AI • Cloud Systems</b><br/>
-  London, United Kingdom 🇬🇧
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-faizan-asim/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/Mr-Faizan-Asim">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://muhammad-faizan-asim.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mr-Faizan-Asim&label=Profile%20Views&color=0e75b6&style=flat-square"/>
-  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-success?style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=Mr-Faizan-Asim&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/Mr-Faizan-Asim?label=Followers&style=for-the-badge&color=blue" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-success?style=for-the-badge" />
 </p>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 About Me
 
-I am a **Software Engineer building scalable full-stack and AI-powered products**.
+```yaml
+name: Muhammad Faizan Asim
+role: Software Engineer
+location: London, United Kingdom 🇬🇧
 
-With **2.5+ years of industry experience**, I have designed and shipped systems used by thousands of users, including:
+focus:
+  - Full-Stack Engineering
+  - Artificial Intelligence
+  - Cloud Architecture
+  - Scalable Backend Systems
 
-* 🚲 A government-backed **e-bike tracking platform used by 5,000+ daily users**
-* 🤖 AI assistants powered by **LLMs, RAG, and machine learning**
-* 🌍 Travel and SaaS platforms for international clients
-* ☁️ Cloud-native applications deployed on **AWS, Azure, and Docker**
+currently_building:
+  - AI-powered applications
+  - Cloud-native platforms
+  - Intelligent automation systems
 
-My focus is building software that sits at the intersection of:
+experience:
+  - Production software used by 5000+ daily users
+  - Full-stack systems for startups & enterprises
+  - AI and research-driven applications
+```
 
-**Software Engineering + Artificial Intelligence + Cloud Infrastructure**
+I am a Software Engineer passionate about creating **high-performance, scalable, and intelligent software solutions**.
 
-> "I enjoy transforming complex ideas into simple, reliable, and scalable products."
+My work sits at the intersection of:
 
----
+⚡ Software Engineering
+🤖 Artificial Intelligence
+☁️ Cloud Computing
+🏗️ System Design
 
-# 💡 Currently
-
-🔭 Building AI-powered platforms as a **Founding Engineer**
-
-🌱 Exploring:
-
-* Agentic AI systems
-* Large Language Models
-* Distributed systems
-* Cloud architecture
-
-🧠 Research interests:
-
-* Explainable AI
-* Computer Vision
-* AI-assisted decision systems
-
-🎤 Community:
-
-* Google Developer Groups Organizer
-* Microsoft Learn Student Ambassador
-* AI & Cloud community speaker
+I enjoy transforming complex ideas into simple, reliable products.
 
 ---
 
-# 📊 Engineering Impact
+# 🚀 Engineering Impact
 
-<table>
-<tr>
-<td align="center">
-<h2>5,000+</h2>
-Daily Users
-</td>
+<p align="center">
 
-<td align="center">
-<h2>40%</h2>
-Sales Growth
-</td>
+<img src="https://img.shields.io/badge/5000%2B-Daily%20Users-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/2.5%2B-Years%20Experience-green?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/150%2B-Students%20Mentored-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20%2B%20Cloud-Engineering-purple?style=for-the-badge"/>
 
-<td align="center">
-<h2>150+</h2>
-Students Mentored
-</td>
-
-<td align="center">
-<h2>250+</h2>
-Community Learners
-</td>
-</tr>
-</table>
+</p>
 
 ---
 
-# 🛠️ Technology Stack
+# 🧰 Technology Universe
 
-## Frontend
+## 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts"/>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,cpp,php,sql" />
 </p>
 
-React.js • Next.js • Tailwind CSS • TypeScript • JavaScript
-
-## Backend
+## 🎨 Frontend Engineering
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,php"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
 </p>
 
-Node.js • Express.js • NestJS • FastAPI • PHP
-
-## AI / Machine Learning
+## ⚙️ Backend & APIs
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,dotnet" />
 </p>
 
-TensorFlow • PyTorch • Hugging Face • scikit-learn • YOLOv8 • LLM APIs • RAG
-
-## Cloud & DevOps
+## 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,githubactions"/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,supabase" />
 </p>
 
-AWS • Azure • Google Cloud • Docker • CI/CD • Kubernetes
+## ☁️ Cloud & DevOps
 
-## Databases
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,git,github,linux" />
+</p>
 
-MongoDB • PostgreSQL • MySQL
+## 🤖 Artificial Intelligence
 
----
+<p>
 
-# ⭐ Featured Projects
+<img src="https://img.shields.io/badge/Generative%20AI-LLMs-blueviolet?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-PyTorch-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-YOLO-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-AI%20Agents-green?style=for-the-badge"/>
 
-## 🤖 Mega Planner — AI Building Regulations Assistant
-
-AI-powered assistant helping users understand UK Building Regulations.
-
-**Built with:**
-
-* JavaScript
-* LLM integration
-* Knowledge-based AI workflows
+</p>
 
 ---
 
-## 🏠 Aasani — AI Local Services Marketplace
+# 🏢 Professional Journey
 
-An AI-powered marketplace connecting residents with trusted local workers.
+### 🚀 Founding Engineer | Your Own Circle
 
-Features:
+Building AI-powered hospitality technology with scalable architecture.
 
-* AI matching
-* Identity verification
-* MERN architecture
+### 💻 Software Engineer | ZI Digital
 
-🏆 Top 3 Winner — Google-powered Hackathon
+Developed production travel technology for international expansion.
 
----
+### 🌱 Software Engineer | Government of Punjab
 
-## 🎓 SkillSphere — AI Microlearning Platform
+Created an e-bike tracking platform serving **5000+ users daily**.
 
-A mentorship platform connecting learners and experts.
+### ⚡ Full Stack Developer | WOIX
 
-Features:
-
-* AI learning recommendations
-* Avatar tutor
-* Smart session management
+Built MERN applications, automation tools, and cloud deployments.
 
 ---
 
-# 💼 Professional Experience
-
-### Founding Engineer — Your Own Circle
-
-**London, UK | 2026 - Present**
-
-Building core technology for an AI-powered hospitality platform.
-
----
-
-### Software Engineer — ZI Digital
-
-**London, UK | 2025**
-
-Built a GDS-based travel platform supporting international expansion.
-
----
-
-### Software Engineer — Government of Punjab
-
-**Pakistan | 2025**
-
-Developed an e-bike and bicycle tracking ecosystem using:
-
-* PHP
-* Google Maps API
-* SQL systems
-
-Supporting **5,000+ daily users**.
-
----
-
-### Full Stack Developer — WOIX
-
-Built production MERN applications for international clients.
-
-Achievements:
-
-* Increased online sales by 40%
-* Supported 1,000+ monthly transactions
-* Created automation tools reducing manual work by 60%
-
----
-
-# 📚 Publications
-
-📄 **Brain-Inspired Spiking Neural Networks for Ultra-Low Power Intelligent Computing Systems**
-
-Spectrum of Engineering Sciences, 2026
-
-📄 **Integrated Vision Transformer-Based Malaria Parasite Detection with Probabilistic Life Cycle Modeling**
-
-2026
-
----
-
-# 🏆 Certifications
-
-* Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
-* AWS Cloud Technical Essentials
-* Debugging Kubernetes
-* CompTIA Security+ SY0-701 Preparation
-* Building Scalable Microservices with TypeScript & Node.js
-* Software Architecture: Domain-Driven Design
-* DeepLearning.AI Machine Learning Specialization
-
----
-
-# 📈 GitHub Analytics
+# 🏆 Recognition & Leadership
 
 <p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mr-Faizan-Asim&show_icons=true&theme=radical&count_private=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Faizan-Asim&layout=compact&theme=radical"/>
+
+<img src="https://img.shields.io/badge/Google%20Developer%20Groups-Organizer-blue?style=for-the-badge&logo=google"/>
+<img src="https://img.shields.io/badge/Microsoft%20Learn%20Student%20Ambassador-purple?style=for-the-badge&logo=microsoft"/>
+<img src="https://img.shields.io/badge/AI%20Community%20Leader-success?style=for-the-badge"/>
+
+</p>
+
+* Organised AI and cloud technology sessions for **250+ students**
+* Built developer communities across UK and Pakistan
+* Mentored students in programming and software engineering
+
+---
+
+# 🔬 Research & Innovation
+
+Interested in:
+
+🧠 Explainable AI
+🤖 Generative AI Systems
+👁️ Computer Vision
+⚡ AI Agents
+🏗️ Scalable Software Architecture
+
+Published research:
+
+* Brain-Inspired Spiking Neural Networks for Ultra-Low Power Intelligent Computing Systems
+* Vision Transformer-Based Malaria Detection System
+
+---
+
+# 📊 GitHub Performance
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mr-Faizan-Asim&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Faizan-Asim&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-faizan-asim&theme=radical"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Faizan-Asim&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-# 🤝 Let's Connect
+# 🌐 Let's Connect
 
 <p align="center">
+
+<a href="https://linkedin.com/in/muhammad-faizan-asim">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
 
 <a href="mailto:mr.faizan.asim@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
 </a>
 
-<a href="https://www.linkedin.com/in/muhammad-faizan-asim/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Mr-Faizan-Asim">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://muhammad-faizan-asim.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel"/>
 </a>
 
 </p>
 
-<p align="center">
-⭐ Building software. Exploring AI. Creating impact.
-</p>
+<h3 align="center">
+⚡ Building software. Exploring AI. Creating impact.
+</h3>
