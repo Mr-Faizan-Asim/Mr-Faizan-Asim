@@ -1,205 +1,84 @@
-<h1 align="center">
-  Hi 👋 I'm Muhammad Faizan Asim
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr-Faizan-Asim/Mr-Faizan-Asim/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/Mr-Faizan-Asim/Mr-Faizan-Asim/main/assets/hero-light.svg" width="100%" alt="Faizan Asim, spelled out in the firing pattern of a spiking neural network">
+</picture>
 
-<h3 align="center">
-  🚀 Software Engineer building Full-Stack Applications, AI Systems & Cloud Infrastructure
-</h3>
+# Software engineer and AI researcher in London
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;AI+%26+Generative+AI+Engineer;Cloud+%26+Backend+Systems+Builder;Open+Source+%26+Developer+Community+Leader" />
-</p>
+I'm Muhammad Faizan Asim. I build full stack products and the AI systems inside them. An e-bike tracking platform I built for the Government of Punjab is used by **more than 5,000 people a day**, and I'm first author on **two AI papers published in 2026**. I have a First in Computer Science from London South Bank University.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mr-Faizan-Asim&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Mr-Faizan-Asim?label=Followers&style=for-the-badge&color=blue" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-success?style=for-the-badge" />
-</p>
+**I'm open to AI, full stack and founding engineer roles** in London, across the UK or remote.
 
----
+[**LinkedIn**](https://www.linkedin.com/in/muhammad-faizan-asim/) &nbsp;·&nbsp; [**Email**](mailto:mr.faizan.asim@gmail.com) &nbsp;·&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=aqZYQHwAAAAJ)
 
-# 👨‍💻 About Me
+## Live products
 
-```yaml
-name: Muhammad Faizan Asim
-role: Software Engineer
-location: London, United Kingdom 🇬🇧
+<a href="https://qshift-pi.vercel.app"><img align="right" width="380" vspace="8" src="./assets/qshift.webp" alt="QShift home page: Make your code quantum-safe, and prove it"></a>
 
-focus:
-  - Full-Stack Engineering
-  - Artificial Intelligence
-  - Cloud Architecture
-  - Scalable Backend Systems
+### [QShift](https://qshift-pi.vercel.app)
 
-currently_building:
-  - AI-powered applications
-  - Cloud-native platforms
-  - Intelligent automation systems
+Finds the cryptography in a codebase that quantum computers will break, then ranks what to fix first against UK, EU and US deadlines.
 
-experience:
-  - Production software used by 5000+ daily users
-  - Full-stack systems for startups & enterprises
-  - AI and research-driven applications
-```
+It exports the evidence auditors ask for: a CycloneDX cryptographic bill of materials and a PDF readiness report. You can scan a public GitHub repository for free.
 
-I am a Software Engineer passionate about creating **high-performance, scalable, and intelligent software solutions**.
+<br clear="both">
 
-My work sits at the intersection of:
+<a href="https://plannerai.dev"><img align="right" width="380" vspace="8" src="./assets/planner-ai.webp" alt="Planner AI home page, showing a building outline with structure, fire safety and sign-off checks"></a>
 
-⚡ Software Engineering
-🤖 Artificial Intelligence
-☁️ Cloud Computing
-🏗️ System Design
+### [Planner AI](https://plannerai.dev)
 
-I enjoy transforming complex ideas into simple, reliable products.
+Keeps construction teams from covering up work before it has been checked. It builds the checklist for a job, says what proof to collect at each stage and warns the team when a photo or sign-off is missing.
 
----
+For projects in England, checks link to the relevant Approved Document.
 
-# 🚀 Engineering Impact
+<br clear="both">
 
-<p align="center">
+<a href="https://lsbubot.vercel.app"><img align="right" width="380" vspace="8" src="./assets/lsbu-assistant.webp" alt="LSBU Student Assistant home page: Your Complete LSBU Student Guide"></a>
 
-<img src="https://img.shields.io/badge/5000%2B-Daily%20Users-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/2.5%2B-Years%20Experience-green?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/150%2B-Students%20Mentored-orange?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20%2B%20Cloud-Engineering-purple?style=for-the-badge"/>
+### [LSBU Student Assistant](https://lsbubot.vercel.app)
 
-</p>
+Answers student questions about enrolment, finance, visas and campus services. It was my final-year project.
 
----
+I built the retrieval system over about 1,200 university web pages. In my evaluation it reached **85% accuracy**, against 61% for BM25 search and 43% for Dialogflow.
 
-# 🧰 Technology Universe
+<br clear="both">
 
-## 💻 Programming Languages
+## Code you can read
 
-<p>
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,cpp,php,sql" />
-</p>
+| Repository | What it does | Built with |
+| :-- | :-- | :-- |
+| [**Contrarium**](https://github.com/Mr-Faizan-Asim/Contrarium) | Extracts the beliefs in what you read, maps where they contradict each other and argues the other side | Next.js, FastAPI, PostgreSQL, pgvector, OpenAI |
+| [**Investor Outreach Agent**](https://github.com/Mr-Faizan-Asim/investor-outreach-mvp) | Finds and scores investors and drafts the emails. The server refuses to send anything a person hasn't approved | Next.js, NestJS, Prisma, BullMQ, Claude |
+| [**FXQuant**](https://github.com/Mr-Faizan-Asim/FXQuant) | Trains a forex model in the browser and tests it on unseen data before any paper trade | TypeScript, React 19, TanStack Start |
+| [**DeepCore-AI**](https://github.com/Mr-Faizan-Asim/DeepCore-AI) | Machine learning notebooks: explainable AI, BERT and RoBERTa fine-tuning, tuberculosis detection from chest X-rays | Python, PyTorch, TensorFlow, SHAP, LIME |
 
-## 🎨 Frontend Engineering
+## Experience
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-</p>
+| Role | What I worked on |
+| :-- | :-- |
+| **Founding Engineer**<br>Your Own Circle | AI-powered hospitality platform on Microsoft Azure, with Azure AI services built into the product |
+| **Software Engineer**<br>ZI Digital | Flight booking platform made of Fastify microservices on Kubernetes, connected to Duffel and Sabre |
+| **Software Engineer, contract**<br>Government of Punjab | E-bike tracking for 5,000+ daily users, with Kafka absorbing sudden load spikes |
+| **Full Stack Developer**<br>WOIX | MERN applications, automation tools and cloud deployments for clients |
 
-## ⚙️ Backend & APIs
+## Research
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,dotnet" />
-</p>
+- [**Integrated Vision Transformer-Based Malaria Parasite Detection with Probabilistic Life Cycle Modeling for Accurate Treatment Outcome Prediction**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aqZYQHwAAAAJ&citation_for_view=aqZYQHwAAAAJ:qxL8FJ1GzNcC)<br>International Journal of Drug Delivery Technology, 2026
+- [**Brain-Inspired Spiking Neural Networks for Ultra-Low Power Intelligent Computing Systems**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aqZYQHwAAAAJ&citation_for_view=aqZYQHwAAAAJ:u5HHmVD_uO8C)<br>Spectrum of Engineering Sciences, 2026
 
-## 🗄️ Databases
+The banner at the top is a spike raster, the plot used to show when each neuron in one of these networks fires. I also work on explainable AI, large language models, AI agents and computer vision.
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,supabase" />
-</p>
+## Stack
 
-## ☁️ Cloud & DevOps
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | `TypeScript` `JavaScript` `Python` `Java` `C++` `C#` `PHP` `SQL` |
+| **Frontend** | `React` `Next.js` `Tailwind CSS` `HTML` `CSS` |
+| **Backend** | `Node.js` `NestJS` `Express` `Fastify` `FastAPI` `.NET` `Kafka` |
+| **AI** | `LLMs` `RAG` `AI agents` `PyTorch` `Hugging Face` `YOLO` `SHAP` |
+| **Data** | `PostgreSQL` `pgvector` `MongoDB` `MySQL` `Supabase` `Firebase` |
+| **Cloud** | `AWS` `Azure` `Google Cloud` `Docker` `Kubernetes` `Linux` |
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,git,github,linux" />
-</p>
+## Community
 
-## 🤖 Artificial Intelligence
-
-<p>
-
-<img src="https://img.shields.io/badge/Generative%20AI-LLMs-blueviolet?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-PyTorch-orange?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-YOLO-red?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-AI%20Agents-green?style=for-the-badge"/>
-
-</p>
-
----
-
-# 🏢 Professional Journey
-
-### 🚀 Founding Engineer | Your Own Circle
-
-Building AI-powered hospitality technology with scalable architecture.
-
-### 💻 Software Engineer | ZI Digital
-
-Developed production travel technology for international expansion.
-
-### 🌱 Software Engineer | Government of Punjab
-
-Created an e-bike tracking platform serving **5000+ users daily**.
-
-### ⚡ Full Stack Developer | WOIX
-
-Built MERN applications, automation tools, and cloud deployments.
-
----
-
-# 🏆 Recognition & Leadership
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Google%20Developer%20Groups-Organizer-blue?style=for-the-badge&logo=google"/>
-<img src="https://img.shields.io/badge/Microsoft%20Learn%20Student%20Ambassador-purple?style=for-the-badge&logo=microsoft"/>
-<img src="https://img.shields.io/badge/AI%20Community%20Leader-success?style=for-the-badge"/>
-
-</p>
-
-* Organised AI and cloud technology sessions for **250+ students**
-* Built developer communities across UK and Pakistan
-* Mentored students in programming and software engineering
-
----
-
-# 🔬 Research & Innovation
-
-Interested in:
-
-🧠 Explainable AI
-🤖 Generative AI Systems
-👁️ Computer Vision
-⚡ AI Agents
-🏗️ Scalable Software Architecture
-
-Published research:
-
-* Brain-Inspired Spiking Neural Networks for Ultra-Low Power Intelligent Computing Systems
-* Vision Transformer-Based Malaria Detection System
-
----
-
-# 📊 GitHub Performance
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mr-Faizan-Asim&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Faizan-Asim&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Faizan-Asim&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# 🌐 Let's Connect
-
-<p align="center">
-
-<a href="https://linkedin.com/in/muhammad-faizan-asim">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:mr.faizan.asim@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://muhammad-faizan-asim.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel"/>
-</a>
-
-</p>
-
-<h3 align="center">
-⚡ Building software. Exploring AI. Creating impact.
-</h3>
+I organise events with Google Developer Groups, most recently **DevFest South London 2026** at London South Bank University. Across the UK and Pakistan I've run AI and cloud sessions for 250+ students and mentored 150+ in programming. I was also a Microsoft Learn Student Ambassador.
