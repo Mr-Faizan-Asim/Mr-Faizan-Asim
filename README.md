@@ -9,7 +9,7 @@ I'm Muhammad Faizan Asim. I build full stack products and the AI systems inside 
 
 **I'm open to AI, full stack and founding engineer roles** in London, across the UK or remote.
 
-[**LinkedIn**](https://www.linkedin.com/in/muhammad-faizan-asim/) &nbsp;·&nbsp; [**Email**](mailto:mr.faizan.asim@gmail.com) &nbsp;·&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=aqZYQHwAAAAJ)
+[**Portfolio**](https://faizanasim.vercel.app) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/muhammad-faizan-asim/) &nbsp;·&nbsp; [**Email**](mailto:mr.faizan.asim@gmail.com) &nbsp;·&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=aqZYQHwAAAAJ)
 
 ## Live products
 
@@ -48,6 +48,7 @@ I built the retrieval system over about 1,200 university web pages. In my evalua
 | Repository | What it does | Built with |
 | :-- | :-- | :-- |
 | [**Islamic Inheritance LLM**](https://github.com/Mr-Faizan-Asim/islamic-inheritance-llm) | Fine-tunes tiny models to reason through inheritance cases in Arabic. The 1.7B model went from 23% to 98% on the public QIAS 2025 test | Python, PyTorch, Qwen3, LoRA |
+| [**CourseCore**](https://github.com/Mr-Faizan-Asim/coursecore) | Course platform with AI agents that draft courses, tutor with sources and suggest grades. The instructor decides the final grade | Django, React, LangGraph, Celery, Docker, Kubernetes |
 | [**Text-to-SQL Fine-Tuning**](https://github.com/Mr-Faizan-Asim/text-to-sql-fine-tuning) | Turns plain English into SQL with a 0.5B model. Correct answers rose from 55% to 75% on 2,000 unseen questions | Python, PyTorch, Qwen2.5-Coder, LoRA |
 | [**Contrarium**](https://github.com/Mr-Faizan-Asim/Contrarium) | Extracts the beliefs in what you read, maps where they contradict each other and argues the other side | Next.js, FastAPI, PostgreSQL, pgvector, OpenAI |
 | [**Investor Outreach Agent**](https://github.com/Mr-Faizan-Asim/investor-outreach-mvp) | Finds and scores investors and drafts the emails. The server refuses to send anything a person hasn't approved | Next.js, NestJS, Prisma, BullMQ, Claude |
